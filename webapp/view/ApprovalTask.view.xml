@@ -1,0 +1,12 @@
+<mvc:View controllerName="com.company.approval.approvaltask.controller.ApprovalTask"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+  <VBox id="approvalVBox" class="sapUiSmallMargin" width="400px">
+    <Title id="approvalTitle" text="承認画面" level="H2" />
+    <Label id="companyLabel" text="会社名" labelFor="companyInput" />
+    <Input id="companyInput" value="{myModel>/company}" width="100%" />
+    <Label id="departmentLabel" text="所属名" labelFor="departmentInput" />
+    <Input id="departmentInput" value="{myModel>/department}" width="100%" />
+    <Button id="approveButton" text="承認" type="Accept" press="onApprove" class="sapUiSmallMarginTop" />
+  </VBox>
+</mvc:View>
